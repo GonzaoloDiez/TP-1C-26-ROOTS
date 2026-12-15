@@ -1,6 +1,6 @@
 # PLUG and PRAY — Trabajo Práctico de Sistemas Operativos (UTN FRBA)
 
-Trabajo práctico de la cátedra de Sistemas Operativos (UTN FRBA) consistente en un sistema distribuido basado en 5 módulos/microservicios que simulan el funcionamiento de un sistema operativo:
+Trabajo práctico **aprobado** de la cátedra de Sistemas Operativos (UTN FRBA) consistente en un sistema distribuido basado en 5 módulos/microservicios que simulan el funcionamiento de un sistema operativo:
 
 - **Kernel Scheduler:** Gestión y planificación de procesos.
 - **Kernel Memory:** Administración de memoria a nivel de kernel.
